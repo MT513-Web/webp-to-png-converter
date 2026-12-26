@@ -1,6 +1,6 @@
 # Bulk WEBP to PNG Converter
 
-A simple, lightweight Python script that converts `.webp` images into `.png` across folders and subfolders—while keeping your original folder structure intact.
+A simple, lightweight Python script that converts `.webp` images into `.png` across folders and subfolders, while keeping your original folder structure intact.
 
 ## Features
 - Converts `.webp` files in nested folders in seconds
