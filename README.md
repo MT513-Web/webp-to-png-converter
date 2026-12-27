@@ -8,7 +8,7 @@ Available as both a **live web app** and a **local Python script**.
 
 ## Live Web App (No Setup Needed)
 
-**[Open Bulk Image Converter](https://webp-to-png-converter-7jb3326cbjfat2zuhwrtnt.streamlit.app)**
+**[Open Bulk Image Converter](https://bulk-image-folder-converter.streamlit.app/)**
 
 ### Features
 - Upload a `.zip` folder (up to **50 MB**) with nested subfolders
